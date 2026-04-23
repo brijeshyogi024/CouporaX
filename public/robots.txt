@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://couporax.online/sitemap.xml
+
+# Admin
+Disallow: /admin/
